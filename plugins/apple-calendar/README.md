@@ -193,4 +193,6 @@ This is an independent integration, not an Apple or OpenAI product.
 
 ## License
 
-This plugin is licensed under the [MIT License](LICENSE).
+The author's original contributions are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+Third-party libraries, services, names, trademarks, and other materials remain subject to their respective licenses and terms. Previously released versions retain their applicable licenses.

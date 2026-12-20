@@ -116,4 +116,6 @@ See [version 1.2.0 release notes](docs/releases/1.2.0.md) for the distribution c
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The author's original contributions are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+Third-party libraries, services, names, trademarks, and other materials remain subject to their respective licenses and terms. Previously released versions retain their applicable licenses.
